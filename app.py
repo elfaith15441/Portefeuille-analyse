@@ -1093,3 +1093,5 @@ with tabs[2]:
 - `export OPENAI_API_KEY="sk-..."`
 - `export OPENAI_MODEL="gpt-4.1-mini"`
 """)
+
+**TEst tes grands morts**
